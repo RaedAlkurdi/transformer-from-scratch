@@ -85,6 +85,14 @@ Each training command creates a new model. There is no resume option, training s
 
 ## Generate
 
+If you ran the one-step training check above, verify that generation can load its checkpoint:
+
+```powershell
+python -m src.generate --checkpoint checkpoints/smoke.pt --prompt "Alice" --max-new-tokens 20
+```
+
+This checks that generation runs. A model trained for one step will usually produce incoherent text.
+
 After training:
 
 ```powershell
